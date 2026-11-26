@@ -1,0 +1,6 @@
+{
+  "name": "GreenAir AI",
+  "description": "Sistema web dinámico de parques urbanos, plazas y espacios recreativos al aire libre con catálogo en Supabase, Google Maps, monitoreo de calidad del aire y asistente con Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
